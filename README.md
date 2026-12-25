@@ -19,7 +19,7 @@ Repository containing weekly reports, research notes, prompt-testing archives, a
 
 | Question | ChatGPT (Free) | Google Gemini (Neon) | Claude (Sonnet 5.6) |
 | :--- | :---: | :---: | :---: |
-| **Q1:** Modified river-crossing logic puzzle (*boat holds farmer + TWO items*) | ❌ Failed (self-contradicted) | ✅ Passed (3 safe crossings + alternate) | ✅ Passed (3 crossings + minimum proof) |
+| **Q1:** Modified river-crossing logic puzzle (*boat holds farmer + TWO items*) | ❌ Failed (ignored eating rule) | ✅ Passed (3 safe crossings + alternate) | ✅ Passed (3 crossings + minimum proof) |
 | **Q2:** 3 differences between India's DPDP Act & EU's GDPR | ✅ Passed (cited) | ✅ Passed (cited + cross-border) | ✅ Passed (cited + May 2027 phase-in) |
 | **Q3:** Photosynthesis in 3 sentences, no `sun`/`light`/`green`/`energy` | ❌ Failed (used `"sunlight"`) | ✅ Passed (`"bright rays from the sky"`) | ✅ Passed (`"brightness... as its stove"`) |
 
