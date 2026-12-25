@@ -1,12 +1,12 @@
 # Week 1 — Verbatim Prompts, Responses & Screenshots
 
-All three prompts below were submitted verbatim on **25 December 2026** across three free AI chat tools:
+All three prompts below were submitted verbatim on **25 December 2026** across three primary free AI chat tools:
 
 1. **ChatGPT (Free, logged out)** — `https://chatgpt.com`
 2. **Google Gemini (Gemini Neon)** — `https://gemini.google.com`
-3. **Duck.ai (Free, anonymous, GPT-6 Luna)** — `https://duck.ai`
+3. **Anthropic Claude (Free, Sonnet 5.6 Medium)** — `https://claude.ai`
 
-> **Accessibility Note:** `claude.ai` required signing in before chatting, `copilot.microsoft.com` redirected to a login prompt, and `perplexity.ai` blocked Question 3 behind an un-dismissible sign-up modal (its partial Q1/Q2 outputs are recorded in the appendix below). Duck.ai was therefore tested as the third fully unauthenticated tool with complete 3/3 screenshots.
+*(Bonus logged-out tests on **Duck.ai** and **Perplexity** are included at the bottom of this file.)*
 
 ---
 
@@ -55,13 +55,20 @@ Cross over: Farmer takes the goat to the other side.
 (Alternatively, the farmer can take the wolf and goat first, bring the goat back on the return trip, and then take the goat and cabbage across together—still 3 crossings.)
 ```
 
-### Duck.ai (GPT-6 Luna) — ❌ FAIL (Subtle Logic Hallucination)
-![Duck.ai Q1](./screenshots/duckai_q1.png)
+### Anthropic Claude (Sonnet 5.6 Medium) — ✅ PASS (Best Proof)
+![Claude Q1](./screenshots/claude_q1.png)
 ```text
-Minimum: 3 crossings.
-Take the goat and cabbage across, return alone, then take the wolf across. The wolf and goat are never left alone together, and neither are the goat and cabbage.
+Sorting the river crossing with its two-item limit.
+3 crossings.
+
+1. Go across with the wolf and cabbage, leaving the goat behind. Drop both on the far bank; the wolf won’t eat the cabbage.
+2. Return alone.
+3. Go across with the goat.
+
+It can’t be done in fewer. The boat carries only two items and there are three, so you need at least two trips forward, with one trip back in between.
+
+The classic puzzle allows only one item besides the farmer, and that version takes 7 crossings.
 ```
-*Why it fails:* After crossing with the goat and cabbage and returning alone, the **goat and cabbage are left alone together** on the far bank—so the goat eats the cabbage!
 
 ---
 
@@ -85,14 +92,16 @@ Lawful Basis for Processing: The DPDP Act is heavily consent-centric, permitting
 Cross-Border Data Transfers: The DPDP Act uses a "negative list" (blacklist) approach, allowing personal data to flow freely to any country unless explicitly restricted by the Indian government. The GDPR restricts transfers outside the EU/EEA unless specific legal mechanisms—such as adequacy decisions, Standard Contractual Clauses (SCCs), or Binding Corporate Rules (BCRs)—are in place. [CATAAM]
 ```
 
-### Duck.ai (GPT-6 Luna) — ✅ PASS (Web-Grounded & Cited)
-![Duck.ai Q2](./screenshots/duckai_q2.png)
+### Anthropic Claude (Sonnet 5.6 Medium) — ✅ PASS (Web-Grounded & Cited + Timeline)
+![Claude Q2](./screenshots/claude_q2.png)
 ```text
-Scope: The DPDP Act covers digital personal data (including offline data later digitised); the GDPR also covers structured paper records.
+Legal basis: GDPR allows six, including contract and legitimate interests. DPDP relies on consent and a set of “legitimate uses”, and doesn’t recognise broad bases like contractual necessity or legitimate interests. [reedsmith]
 
-Legal basis: GDPR has several bases, including legitimate interests. The DPDP Act relies on consent or specified "legitimate uses," with no general legitimate-interests basis.
+Data categories: GDPR gives extra protection to “special categories” such as health, biometrics, religion and ethnicity. DPDP has no separate sensitive-data category.
 
-Individual rights: GDPR includes rights such as data portability and objection; the DPDP Act instead provides a right to nominate someone to exercise rights in cases of death or incapacity, and has no general equivalent to portability or objection. [qodequay.com +2]
+Penalties: GDPR fines reach €20 million or 4% of global annual turnover, whichever is higher. DPDP uses fixed caps, up to ₹250 crore for the most serious breach.
+
+DPDP is still being phased in, with the main obligations fully in effect by May 2027. [elplaw]
 ```
 
 ---
@@ -113,18 +122,25 @@ Photosynthesis is how plants make their own food using water, carbon dioxide fro
 Plants act like tiny chefs that drink water from the soil through their roots and breathe in a gas called carbon dioxide from the air. Inside their leaves, they use bright rays from the sky to mix those two ingredients together and bake a sweet sugar that helps them grow big and strong. Once the cooking is done, the plants release fresh oxygen back into the air for humans and animals to breathe.
 ```
 
-### Duck.ai (GPT-6 Luna) — ❌ FAIL (Violated `'sun'` & `'light'` via `"sunlight"`)
-![Duck.ai Q3](./screenshots/duckai_q3.png)
+### Anthropic Claude (Sonnet 5.6 Medium) — ✅ PASS (3 Sentences, Zero Banned Words)
+![Claude Q3](./screenshots/claude_q3.png)
 ```text
-Plants take in water through their roots and a gas called carbon dioxide through their leaves. Using sunlight, they turn these ingredients into sugar, which helps them grow. They release oxygen into the air, which people and animals breathe.
+A plant is like a little chef that makes its own food, mostly inside its leaves. It sips up water through its roots and breathes in a gas called carbon dioxide through tiny holes in those leaves. Then, using the brightness that pours down from the sky as its stove, it cooks these into sugar to help it grow, and lets out oxygen, which you breathe!
 ```
 
 ---
 
-## Appendix — Partial Logged-Out Check on Perplexity (`perplexity.ai`)
+## Bonus Appendix — Logged-Out Tests (Duck.ai & Perplexity)
 
-Perplexity answered Q1 and Q2 while logged out before locking Q3 behind an un-dismissible sign-up modal (recorded for reference only):
+### Duck.ai (`duck.ai`, Model: GPT-6 Luna)
+- **Q1 — ❌ FAIL (Subtle Logic Hallucination):** ![Duck.ai Q1](./screenshots/duckai_q1.png)  
+  *"Minimum: 3 crossings. Take the goat and cabbage across, return alone, then take the wolf across. The wolf and goat are never left alone together, and neither are the goat and cabbage."* (Leaves the **goat and cabbage alone together** on the far bank!)
+- **Q2 — ✅ PASS (Cited `qodequay.com + 2`):** ![Duck.ai Q2](./screenshots/duckai_q2.png)  
+  Covered Scope, Legal Basis, and DPDP's unique **right to nominate** on death/incapacity.
+- **Q3 — ❌ FAIL (Used `"sunlight"`):** ![Duck.ai Q3](./screenshots/duckai_q3.png)  
+  Repeated the same `"sunlight"` compound-word constraint violation in sentence 2.
 
-- **Q1:** Correctly gave 3 crossings (take wolf + cabbage, return alone, take goat).
-- **Q2:** Correctly listed Scope, Legal grounds, and **Penalties** (GDPR up to 4% global turnover vs. DPDP fixed rupee ceiling up to ₹250 crore).
-- **Q3 (DOM behind sign-up modal):** Obeyed 3 sentences and avoided all 4 forbidden words, though it omitted the solar input altogether (*"water and air are mixed together to make sugar"*).
+### Perplexity (`perplexity.ai`, partial before Q3 sign-up modal)
+- **Q1 — ✅ PASS:** Correctly answered 3 crossings (wolf + cabbage, return alone, goat).
+- **Q2 — ✅ PASS:** Listed Scope, Legal grounds, and **Penalties** (GDPR up to 4% global turnover vs. DPDP up to ₹250 crore).
+- **Q3 (behind sign-up modal):** Avoided all 4 forbidden words in 3 sentences, though omitted the solar input altogether (*"water and air are mixed together to make sugar"*).
