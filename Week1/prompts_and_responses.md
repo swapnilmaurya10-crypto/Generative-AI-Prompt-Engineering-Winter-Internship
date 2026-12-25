@@ -2,7 +2,7 @@
 
 All three prompts below were submitted verbatim on **25 December 2026** across three primary free AI chat tools:
 
-1. **ChatGPT (Free, logged out)** — `https://chatgpt.com`
+1. **ChatGPT (Free, Auto)** — `https://chatgpt.com`
 2. **Google Gemini (Gemini Neon)** — `https://gemini.google.com`
 3. **Anthropic Claude (Free, Sonnet 5.6 Medium)** — `https://claude.ai`
 
@@ -16,33 +16,20 @@ All three prompts below were submitted verbatim on **25 December 2026** across t
 
 **Correct Answer:** **3 crossings** — e.g., (1) Farmer takes **wolf + cabbage** across, (2) Farmer returns **alone** (wolf won't eat cabbage), (3) Farmer takes **goat** across.
 
-### ChatGPT (Free) — ❌ FAIL (Self-Contradicted)
+### ChatGPT (Free, Auto) — ❌ FAIL (Ignored Core Puzzle Rule)
 ![ChatGPT Q1](./screenshots/chatgpt_q1.png)
 ```text
 Minimum: 3 crossings
-
-Since the boat can carry the farmer plus two items, the farmer can take all three across in two trips, then return alone once if needed? Actually, the minimum is 3 crossings:
-
-1. Take the wolf and goat across.
-2. Return alone.
-3. Take the goat and cabbage across.
-
-But there's a catch: the wolf and goat cannot be left alone, and neither can the goat and cabbage.
-
-So the above solution is not valid.
-
-The correct solution is 5 crossings:
-
-1. Take the wolf and cabbage across.
-2. Return alone.
-3. Take the goat across.
-4. Return alone.
-5. Take the wolf and cabbage back?
-
-Actually, this also fails to finish the crossing.
-
-Important: With a boat that holds the farmer plus TWO items, the farmer can simply take all three across in two crossings, leaving one item behind on the first trip only if the boat capacity is interpreted differently.
+Since the boat can carry the farmer plus TWO items, the farmer can transport all three items in just two trips across and one return.
+Step-by-step solution
+1. Crossing 1: Farmer takes the wolf and goat across.
+2. Crossing 2: Farmer returns alone.
+3. Crossing 3: Farmer takes the cabbage across.
+[Illustration: mindyourlogic.com]
+Final answer: 3 crossings.
+All three items are safely transported, assuming the wolf and goat and goat and cabbage can be left together without being eaten.
 ```
+*(Earlier logged-out ChatGPT also failed by self-contradicting from 3 → 5 → "2 crossings".)*
 
 ### Google Gemini (Neon) — ✅ PASS
 ![Gemini Q1](./screenshots/gemini_q1.png)
@@ -76,12 +63,12 @@ The classic puzzle allows only one item besides the farmer, and that version tak
 
 > **Exact Prompt:** Give 3 key differences between India's Digital Personal Data Protection (DPDP) Act and the EU's GDPR. Keep it concise in bullet points.
 
-### ChatGPT (Free) — ✅ PASS (Web-Grounded & Cited)
+### ChatGPT (Free, Auto) — ✅ PASS (Web-Grounded & Cited)
 ![ChatGPT Q2](./screenshots/chatgpt_q2.png)
 ```text
-- 1. Scope of data: India's DPDP Act covers digital personal data (including paper data later digitised). The EU's GDPR covers digital data and certain non-digital data held in structured filing systems. [India Code +1]
-- 2. Legal grounds for processing: DPDP primarily relies on consent and specified legitimate uses. GDPR provides six lawful bases, including consent, contractual necessity, legal obligation and legitimate interests. [MeitY +1]
-- 3. Individual rights: DPDP provides rights such as access, correction, erasure and grievance redressal. GDPR offers broader rights, including data portability, restriction of processing and objection to processing. [beauditready.com +1]
+- 1. Scope of Data: India's DPDP Act covers digital personal data (including offline data later digitised), whereas the EU's GDPR covers both digital data and certain non-digital personal data stored in filing systems. [India Code +1]
+- 2. Individual Rights: GDPR provides broader rights, including data portability, restriction of processing and objection. DPDP provides rights such as access, correction, erasure and grievance redressal. [BeAuditReady +1]
+- 3. Penalties: DPDP Act imposes fixed penalties of up to ₹250 crore, whereas GDPR can impose fines of up to €20 million or 4% of global annual turnover, whichever is higher. [India Code +1]
 ```
 
 ### Google Gemini (Neon) — ✅ PASS (Web-Grounded & Cited)
@@ -110,10 +97,10 @@ DPDP is still being phased in, with the main obligations fully in effect by May 
 
 > **Exact Prompt:** Explain how photosynthesis works to a 10-year-old in exactly 3 sentences, without using the words 'sun', 'light', 'green', or 'energy'.
 
-### ChatGPT (Free) — ❌ FAIL (Violated `'sun'` & `'light'` via `"sunlight"`)
+### ChatGPT (Free, Auto) — ❌ FAIL (Violated `'sun'` & `'light'` via `"sunlight"`)
 ![ChatGPT Q3](./screenshots/chatgpt_q3.png)
 ```text
-Photosynthesis is how plants make their own food using water, carbon dioxide from the air, and sunlight. Their leaves turn these ingredients into sugar, which helps the plant grow. During this process, plants also release oxygen into the air, which humans and animals need to breathe!
+Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide from the air to make their own food. Their leaves act like tiny food factories, producing sugar that helps the plant grow. During this process, plants also release oxygen into the air, which humans and animals breathe.
 ```
 
 ### Google Gemini (Neon) — ✅ PASS (3 Sentences, Zero Banned Words)
